@@ -1,0 +1,32 @@
+body{
+    background-color:141426;
+    color:white;
+    font-family:arial,sans-serif;
+    text-align:center;
+}
+
+h1{
+    margin-top:40px;
+    color:purple;
+
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    grid-template-rows:repeat(3,100px);
+    justify-content:center;
+}
+
+.cell{
+    background-color:gray;
+    color:white;
+    width:100px;
+    height:100px;
+    cursor:pointer;
+
+}
+
+.cell:hover{
+    background-color:pink;
+}
